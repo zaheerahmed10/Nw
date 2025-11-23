@@ -1,0 +1,208 @@
+/* Reset default margin/padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    background-color: #02060C;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Header styling */
+header {
+    height: 80px;
+    background-color: #0A3A71;
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10px;
+    z-index: 1000;
+    text-align: center;
+}
+
+/* Hero section */
+.hero {
+    display: flex;
+    justify-content: center;
+}
+
+/* Main card */
+.maindiv {
+    height: 300px;
+    width: 500px;
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #00ff33;
+}
+
+.main {
+    height: 280px;
+    width: 480px;
+    background-color: #02060C;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.adm {
+    height: 150px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Additional ad section */
+.ad {
+    text-align: center;
+    height: 120px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a {
+    border-radius: 15px;
+    height: 100px;
+    width: 900px;
+    background-color: #02060C;
+    border: 5px solid #00ff33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.n {
+    height: auto;
+    background-color: #02060C;
+    border: 5px double #00ff33;
+    text-align: center;
+    padding: 20px;
+}
+
+.ra {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.rashid {
+    height: auto;
+    width: 500px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.md {
+    height: auto;
+    width: 480px;
+    background-color: #02060C;
+    border: 5px solid #00ff33;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+footer {
+    height: 80px;
+    background-color: white;
+    margin-top: 30px;
+    text-align: center;
+    color: red;
+    padding-top: 20px;
+}
+
+.bu {
+    height: 50px;
+    width: 80%;
+    max-width: 400px;
+    background-color: blue;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.bu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .maindiv {
+        width: 90%;
+        height: auto;
+        margin-top: 120px;
+    }
+
+    .main {
+        width: 95%;
+        height: auto;
+        font-size: 14px;
+    }
+
+    .ad {
+        width: 90%;
+        height: auto;
+    }
+
+    .a {
+        width: 95%;
+        height: auto;
+        font-size: 14px;
+    }
+
+    .rashid {
+        width: 90%;
+        height: auto;
+    }
+
+    .md {
+        width: 95%;
+        height: auto;
+        font-size: 14px;
+    }
+
+    .bu {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    footer h3 {
+        font-size: 14px;
+    }
+}
